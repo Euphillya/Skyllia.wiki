@@ -17,6 +17,6 @@ Il est possible de restaurer facilement une île en utilisant une sauvegarde ant
 ## 4. Conception Orientée Skyblock
 ### Fonctionnalités de Base : 
 Le plugin est conçu pour fonctionner sur l'aspect générique de ce qu'est un skyblock, sans ajouts extravagants.
-###Extensions vs Fonctionnalités de Base : 
+### Extensions vs Fonctionnalités de Base : 
 L'idée est de privilégier l'ajout de fonctionnalités via des extensions plutôt que sur le plugin de base. Cette approche vise à faciliter l'isolation et la désactivation temporaire de problèmes spécifiques, plutôt que de devoir arrêter tout le système en raison d'un bug.
 Ces points mettent en lumière la manière dont le plugin améliore l'expérience de jeu dans Minecraft, en se concentrant sur l'optimisation de l'espace, la facilité de gestion des îles, et une approche modulaire pour l'ajout de fonctionnalités.
