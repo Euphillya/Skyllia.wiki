@@ -1,5 +1,3 @@
-Le plugin décrit offre une série de fonctionnalités avancées pour la gestion et la création d'îles dans Minecraft. Voici une présentation structurée de ses caractéristiques principales :
-
 ## 1. Génération d'Îles
 ### Création Automatique : 
 Le plugin génère automatiquement des îles sur chaque fichier région de Minecraft (à noter qu'il ne s'agit pas d'une région Folia).
