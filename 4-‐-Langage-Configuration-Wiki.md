@@ -9,22 +9,6 @@ Le plugin supporte le formatage MiniMessage !
 
 ## Island Commands
 
-### Access
-- `close`: "Votre île est maintenant fermée."
-- `open`: "Votre île est maintenant ouverte."
-
-### Expel
-- `not-enough-args`: "La commande n'est pas complète : /skyllia expel <player>"
-- `player-not-in-island`: "Le joueur n'est pas sur votre île."
-- `player-failed`: "Le joueur ne peut être expulsé de votre île."
-
-### Permission
-- `fail-high-equals-status`: "Vous ne pouvez pas modifier vos propres permissions ou celles des rôles supérieurs."
-
-### Delete
-- `success`: "L'île a été supprimée avec succès."
-- `only-owner`: "Seul le propriétaire peut exécuter cette commande."
-
 ### Generic
 - `not-member`: "Le joueur n'est pas membre de l'île."
 - `error`: "Une erreur s'est produite. Contactez un administrateur."
@@ -40,6 +24,40 @@ Le plugin supporte le formatage MiniMessage !
   - `permission-denied`: "Vous n'avez pas la permission de faire cela."
   - `already-exist`: "Vous avez déjà une île."
   - `command-already-execution`: "La commande est déjà en cours d'exécution, veuillez patienter."
+
+### Create
+- `type-no-exist`: "Le type d'île sélectionné n'existe pas."
+- `finish`: "Bienvenue sur votre île !"
+- `error`: "Une erreur s'est produite lors de la création de l'île."
+- `in-progress`: "L'île est en cours de création."
+- `schem-no-exist`: "La schematic pour créer l'île n'existe pas."
+
+### Delete
+- `success`: "L'île a été supprimée avec succès."
+- `only-owner`: "Seul le propriétaire peut exécuter cette commande."
+
+### Access
+- `close`: "Votre île est maintenant fermée."
+- `open`: "Votre île est maintenant ouverte."
+
+### Ban
+- `not-enough-args`: "La commande n'est pas complète : /skyllia ban <player>"
+- `failed-player-in-island`: "Le joueur ne peut pas être ban, car il est membre de votre île."
+- `success`: "Le joueur a été banni de votre île."
+
+### Unban
+- `not-enough-args`: "La commande est incomplète : /skyllia unban <player>"
+- `player-not-banned`: "Le joueur n'est pas banni."
+- `success`: "Le joueur a été débanni.";
+- `failed`: "Le joueur n'a pas été banni pour une raison inconnue."
+
+### Expel
+- `not-enough-args`: "La commande n'est pas complète : /skyllia expel <player>"
+- `player-not-in-island`: "Le joueur n'est pas sur votre île."
+- `player-failed`: "Le joueur ne peut être expulsé de votre île."
+
+### Permission
+- `fail-high-equals-status`: "Vous ne pouvez pas modifier vos propres permissions ou celles des rôles supérieurs."
 
 ### Home
 - `success`: "Vous avez été téléporté sur votre île."
@@ -88,13 +106,6 @@ Le plugin supporte le formatage MiniMessage !
 
 ### Transfer
 - `success`: "Le nouveau propriétaire de l'île est : %new_owner%."
-
-### Create
-- `type-no-exist`: "Le type d'île sélectionné n'existe pas."
-- `finish`: "Bienvenue sur votre île !"
-- `error`: "Une erreur s'est produite lors de la création de l'île."
-- `in-progress`: "L'île est en cours de création."
-- `schem-no-exist`: "La schematic pour créer l'île n'existe pas."
 
 ### Invite
 - `already-on-an-island`: "Vous êtes déjà sur une île."
