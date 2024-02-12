@@ -2,7 +2,7 @@
 
 ### `config-version`
 - **Description**: Indique la version de la configuration utilisée.
-- **Valeur**: `1`
+- **Valeur**: `2`
 
 ### `verbose`
 - **Description**: Active ou désactive le mode verbeux.
