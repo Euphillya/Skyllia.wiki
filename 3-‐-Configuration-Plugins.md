@@ -40,14 +40,14 @@
 
 #### `worlds.sky-overworld`
 
-- **environment**: Type d'environnement du monde (`NORMAL`, `NETHER`, `END`).
+- **environment**: Type d'environnement du monde (`NORMAL`, `NETHER`, `THE_END`).
 - **nether-portal**: Destination des portails du Nether (`sky-nether`).
-- **end-portal-tp**: Destination des portails de l'End (`sky-nether`).
+- **end-portal-tp**: Destination des portails de l'End (`sky-end`).
 
 #### `worlds.sky-nether`
-- **environment**: Type d'environnement du monde (`NORMAL`, `NETHER`, `END`).
+- **environment**: Type d'environnement du monde (`NORMAL`, `NETHER`, `THE_END`).
 - **nether-portal**: Destination des portails vers le monde survie (`sky-overworld`).
-- **end-portal-tp**: Destination des portails de l'End dans le Nether (`sky-overworld`).
+- **end-portal-tp**: Destination des portails de l'End dans le Nether (`sky-end`).
 
 ### `sgbd`
 #### `sgbd.mariadb`
