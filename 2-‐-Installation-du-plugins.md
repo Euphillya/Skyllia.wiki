@@ -8,7 +8,7 @@ Le plugin **Skyllia** pour Minecraft est conçu pour améliorer la stabilité et
 - **[WorldEdit](https://modrinth.com/plugin/worldedit)/[FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit)** :
   - *Importance* : Obligatoire
   - *Rôle* : Fournit des outils essentiels pour la création d'île Skyblock.
-- **[EssentialsX](https://modrinth.com/plugin/essentialsx)** :
+- **[EssentialsX](https://modrinth.com/plugin/essentialsx)** *Deprecated* :
   - *Importance* : Optionnel
   - *Rôle* : Ajoute des fonctionnalités supplémentaires pour améliorer l'expérience de jeu.
 
