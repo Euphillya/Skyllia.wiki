@@ -8,17 +8,14 @@ Le plugin **Skyllia** pour Minecraft est conçu pour améliorer la stabilité et
 - **[WorldEdit](https://modrinth.com/plugin/worldedit)/[FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit)** :
   - *Importance* : Obligatoire
   - *Rôle* : Fournit des outils essentiels pour la création d'île Skyblock.
-- **[EssentialsX](https://modrinth.com/plugin/essentialsx)** *Deprecated* :
-  - *Importance* : Optionnel
-  - *Rôle* : Ajoute des fonctionnalités supplémentaires pour améliorer l'expérience de jeu.
 
 ### Versions de Minecraft Prises en Charge
 - **[Folia](https://papermc.io/software/folia)** :
-  - *Version Recommandée* : Optimisé pour fonctionner au mieux avec les versions 1.19.4 à 1.20.2.
+  - *Version Recommandée* : Optimisé pour fonctionner au mieux avec les versions 1.19.4+
 - **[PaperMC](https://papermc.io/downloads/paper)** :
-  - *Fourchette de Compatibilité* : Compatible avec Paper version 1.20.1 build #42 et versions ultérieures.
+  - *Fourchette de Compatibilité* : Compatible avec Paper version 1.17+
 - **[Spigot/Bukkit](https://getbukkit.org/download/spigot)** :
-  - *Fourchette de Compatibilité* : Absolument pas compatible !
+  - *Fourchette de Compatibilité* : Compatible avec Spigot version 1.17+
 
 ## Base de Données
 
