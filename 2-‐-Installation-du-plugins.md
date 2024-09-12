@@ -1,31 +1,27 @@
-# Wiki du Plugin Skyllia pour Minecraft
+# Skyllia Plugin Wiki for Minecraft
 
-Le plugin **Skyllia** pour Minecraft est conçu pour améliorer la stabilité et l'extensibilité du mode skyblock, en restant fidèle à l'essence originale du jeu. L'objectif principal est d'optimiser l'expérience skyblock plutôt que de la révolutionner.
+The **Skyllia** plugin for Minecraft is designed to enhance the stability and extensibility of the skyblock mode, staying true to the original essence of the game. The main goal is to optimize the skyblock experience rather than revolutionize it.
 
-## Compatibilité et Exigences Techniques
+## Compatibility and Technical Requirements
 
-### Plugins Compatibles
-- **[WorldEdit](https://modrinth.com/plugin/worldedit)/[FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit)** :
-  - *Importance* : Obligatoire
-  - *Rôle* : Fournit des outils essentiels pour la création d'île Skyblock.
+### Compatible Plugins
+- **[WorldEdit](https://modrinth.com/plugin/worldedit)/[FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit)**:
+  - *Importance*: Mandatory
+  - *Role*: Provides essential tools for creating Skyblock islands.
 
-### Versions de Minecraft Prises en Charge
-- **[Folia](https://papermc.io/software/folia)** :
-  - *Version Recommandée* : Optimisé pour fonctionner au mieux avec les versions 1.19.4+
-- **[PaperMC](https://papermc.io/downloads/paper)** :
-  - *Fourchette de Compatibilité* : Compatible avec Paper version 1.17+
-- **[Spigot/Bukkit](https://getbukkit.org/download/spigot)** :
-  - *Fourchette de Compatibilité* : Compatible avec Spigot version 1.17+
+### Supported Minecraft Versions
+- **[Folia](https://papermc.io/software/folia)**:
+  - *Recommended Version*: Optimized for the best performance with versions 1.20+
+- **[PaperMC](https://papermc.io/downloads/paper)**:
+  - *Compatibility Range*: Compatible with Paper version 1.20+
 
-## Base de Données
+## Database
 
-- **Système de Gestion de Base de Données** :
-  - *Types Supportés* : MySQL/MariaDB
-  - *Rôle* : Essentiel pour une gestion de données efficace et sécurisée.
+- **Database Management System**:
+  - *Supported Types*: MySQL/MariaDB
+  - *Role*: Essential for efficient and secure data management.
 
-## Philosophie et Objectifs du Plugin
+## Plugin Philosophy and Goals
 
-- **Stabilité** : Met l'accent sur une expérience de skyblock stable, réduit les bugs et assure une performance constante.
-- **Extensibilité** : Conçu pour une extension facile avec de nouvelles fonctionnalités, sans perturber la stabilité du plugin principal.
-
-
+- **Stability**: Focuses on providing a stable skyblock experience, reducing bugs and ensuring consistent performance.
+- **Extensibility**: Designed for easy expansion with new features without disrupting the stability of the core plugin.
