@@ -1,5 +1,3 @@
-# Skyllia Island Permissions
-
 Skyllia offers a flexible island permission management system based on roles such as **Owner**, **Co-owner**, **Visitor**, etc. Each role has a default set of permissions that the island owner or co-owner can adjust to control what players can do.
 
 ## Table of Contents
