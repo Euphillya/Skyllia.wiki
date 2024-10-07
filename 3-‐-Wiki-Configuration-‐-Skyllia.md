@@ -35,9 +35,20 @@ Example configuration:
 - **change-gamemode**: Allows changing the game mode when teleporting to an island (`true`).
 
 ##### `settings.player.island.delete`
-- **clear-inventory**: Clears the player's inventory when deleting their island (`true`).
-- **clear-enderchest**: Clears the Ender chest content (`true`).
+- **clear-inventory**: Clears the player's inventory when their island is deleted (`true`).
+- **clear-enderchest**: Clears the contents of the player's Ender chest (`true`).
 - **clear-experience**: Resets the player's experience points (`true`).
+
+##### `settings.player.island.kicked`
+- **clear-inventory**: Clears the player's inventory when they are kicked from their island (`true`).
+- **clear-enderchest**: Clears the contents of the player's Ender chest (`true`).
+- **clear-experience**: Resets the player's experience points (`true`).
+
+##### `settings.player.island.leave`
+- **clear-inventory**: Clears the player's inventory when they leave their island (`true`).
+- **clear-enderchest**: Clears the contents of the player's Ender chest (`true`).
+- **clear-experience**: Resets the player's experience points (`true`).
+
 
 ##### `settings.player.join.teleport`
 - **own-island**: Teleports the player to their own island when joining (`true`).
@@ -88,7 +99,7 @@ Example configuration:
 - **password**: Database password (`azerty123@`).
 - **database**: Name of the database (`skyllia`).
 - **port**: Database server port (`3306`).
-- **version**: Version of the database configuration (`3`).
+- **version**: Version of the database configuration (`4`).
 - **maxPool**: Maximum number of connections in the pool (`5`).
 - **username**: Username (`admin`).
 - **useSSL**: Whether to use SSL (`false`).
