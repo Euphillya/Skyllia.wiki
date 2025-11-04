@@ -64,6 +64,7 @@ itemLore: []                   # Texte additionnel
 | ------------------------ | ---------------------------- | -------------------------------- |
 | 🎁 Donner un item        | `ITEM:<MATERIAL> <quantité>` | Ajoute l’objet dans l’inventaire |
 | 🖥 Exécuter une commande | `CMD:<commande>`             | `%player%` remplacé              |
+| 🏦 Donner de l'argent en banque |`BANk:<Number>`       | Ajout de l'argent dans la banque d'ile |
 
 ---
 
