@@ -46,7 +46,7 @@ itemLore: []                   # Lore additionnel dans le GUI
 
 ---
 
-## 🎯 Requirements disponibles (future maj: [PR 89](https://github.com/Euphillya/Skyllia/pull/89))
+## 🎯 Requirements disponibles
 
 > ⚠️ Beaucoup de requirements sont **progressifs** : on enregistre une progression partielle par île (`ProgressStoragePartial`).
 > Lors de la “consommation”, le plugin prélève/valide ce qui manque et stocke l’avancement.
