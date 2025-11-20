@@ -6,7 +6,7 @@ The **Skyllia** plugin for Minecraft is designed to enhance the stability and ex
 
 ### Compatible Plugins
 - **[WorldEdit](https://modrinth.com/plugin/worldedit)/[FastAsyncWorldEdit](https://modrinth.com/plugin/fastasyncworldedit)**:
-  - *Importance*: Mandatory
+  - *Importance*: Recommanded
   - *Role*: Provides essential tools for creating Skyblock islands.
 
 ### Supported Minecraft Versions
