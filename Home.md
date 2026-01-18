@@ -7,7 +7,7 @@ Bienvenue dans la documentation complète de Skyllia, le plugin Skyblock pour Fo
 Nouveau sur Skyllia ? Commencez ici :
 
 1. [Vue d'ensemble](introduction-overview.md) - Découvrir Skyllia
-2. [Prérequis](introduction-requirements.md - Ce dont vous avez besoin
+2. [Prérequis](introduction-requirements.md) - Ce dont vous avez besoin
 3. [Installation](installation/quick-start.md) - Guide d'installation
 
 ## 📚 Sections principales
